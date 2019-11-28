@@ -1,10 +1,12 @@
-# Commit Message Format
+###  Commit Message Format
  
+```
 <story-type>(short-title): <description>
 <new-line>
 <bullet-listed-commit-body>
 <new-line>
 [<status>]
+```
 
 ```
  <story-type> can be either of:
